@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Portfolio – Alexander Scottish</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">
+        <span class="brand-title">Online Portfolio</span>
+        <span class="brand-sub">just another My Blog site</span>
+      </a>
+
+      <nav id="nav" class="nav">
+        <button class="nav-toggle" aria-label="Open Menu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skill</a></li>
+          <li><a href="#testimonials">Testimonial</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact" class="btn btn-sm">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg" role="img" aria-label="Developer portrait"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title">Ronit Maurya</h1>
+      <p class="hero-sub">
+        Hi, I am a Professional Developer and ICT Degree holder. I have five years
+        experience in IT Sector as an ICT Lecturer. I’d like…
+      </p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="1.jpg" alt="Alexander portrait" />
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I am Developer blends expertise with industry know-how to guide your next
+          property development.
+        </p>
+        <p>
+          Software Developers use software development languages and tools to write, edit,
+          maintain, and test computer software. They follow the software development lifecycle (SDLC)
+          to design, build, test, and deploy applications while collaborating with cross-functional teams.
+        </p>
+        <a href="assets/Alexander-Scottish-Resume.pdf" class="btn btn-outline" download>
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title center">Services</h2>
+      <div class="cards three">
+        <article class="card">
+          <i class="fa-solid fa-laptop-code card-icon"></i>
+          <h3>Web Development</h3>
+          <p>Modern, fast, accessible websites with clean, maintainable code.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-mobile-screen-button card-icon"></i>
+          <h3>Responsive Design</h3>
+          <p>Pixel-perfect layouts that look great on any device.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-cloud-arrow-up card-icon"></i>
+          <h3>Deployment & DevOps</h3>
+          <p>CI/CD, cloud hosting, performance and security best practices.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2 class="section-title center">Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <span>HTML/CSS</span><div class="bar"><i style="width: 95%"></i></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span><div class="bar"><i style="width: 90%"></i></div>
+        </div>
+        <div class="skill">
+          <span>React</span><div class="bar"><i style="width: 85%"></i></div>
+        </div>
+        <div class="skill">
+          <span>Node.js</span><div class="bar"><i style="width: 80%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title center">Testimonials</h2>
+      <div class="cards two">
+        <blockquote class="card quote">
+          <p>"Alexander delivered an exceptional product ahead of schedule."</p>
+          <footer>— Sarah J., Product Manager</footer>
+        </blockquote>
+        <blockquote class="card quote">
+          <p>"Great communicator with deep technical knowledge."</p>
+          <footer>— Ahmed R., CTO</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <h2 class="section-title center">Experience</h2>
+      <div class="timeline">
+        <div class="titem">
+          <span class="tdate">2023 — Present</span>
+          <h3>Senior Developer • TechLabs</h3>
+          <p>Leading a team building scalable SaaS applications.</p>
+        </div>
+        <div class="titem">
+          <span class="tdate">2020 — 2023</span>
+          <h3>Frontend Engineer • PixelWorks</h3>
+          <p>Created design systems and optimized performance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Works (Portfolio) ===== -->
+  <section id="works" class="section">
+    <div class="container">
+      <h2 class="section-title center">Works</h2>
+      <div class="grid works-grid">
+        <a class="work" href="#" aria-label="Project One">
+          <img src="assets/work1.jpg" alt="Project One screenshot">
+          <span>Project One</span>
+        </a>
+        <a class="work" href="#" aria-label="Project Two">
+          <img src="assets/work2.jpg" alt="Project Two screenshot">
+          <span>Project Two</span>
+        </a>
+        <a class="work" href="#" aria-label="Project Three">
+          <img src="assets/work3.jpg" alt="Project Three screenshot">
+          <span>Project Three</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Blog ===== -->
+  <section id="blog" class="section alt">
+    <div class="container">
+      <h2 class="section-title center">Blog</h2>
+      <div class="cards three">
+        <article class="card post">
+          <h3><a href="#">Improving Web Performance in 2025</a></h3>
+          <p>Quick wins and deeper optimizations for blazing-fast sites.</p>
+        </article>
+        <article class="card post">
+          <h3><a href="#">Design Systems that Scale</a></h3>
+          <p>How to build consistent UI across large teams.</p>
+        </article>
+        <article class="card post">
+          <h3><a href="#">Deploying with Confidence</a></h3>
+          <p>CI/CD pipelines and testing strategies that stick.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title center">Contact</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="grid two">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Alexander Scottish. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JS for nav + year -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', nav.classList.contains('open'));
+    });
+  </script>
+</body>
+</html>
